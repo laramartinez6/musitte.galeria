@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Musitte - Café & Música</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@500;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header class="header">
+    <div class="logo-container">
+      <img src="musitte.png" alt="Logo de Musitte" class="logo">
+      <h1 class="nombre">Musitte</h1>
+    </div>
+
+    <nav class="nav">
+      <ul>
+        <li><a href="index.html" class="active">Inicio</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="productos.html">Productos</a></li>
+        <li><a href="promociones.html" class="active">Promociones</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+
+      </ul>
+    </nav>
+  </header>
+
+
+<div class="contact-container">
+        <h2>Contacto y Reservas</h2>
+        <p>Completá el formulario para hacer tu reserva o consultarnos cualquier duda. ¡Te esperamos!</p>
+
+        <form action="#" method="post">
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre" required>
+
+            <label for="email">Correo electrónico:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="telefono">Teléfono:</label>
+            <input type="tel" id="telefono" name="telefono">
+
+            <label for="fecha">Fecha de reserva:</label>
+            <input type="date" id="fecha" name="fecha">
+
+            <label for="mensaje">Mensaje:</label>
+            <textarea id="mensaje" name="mensaje" rows="4" placeholder="Ej: Mesa para 2 personas a las 18:00"></textarea>
+
+            <button type="submit">Enviar reserva</button>
+        </form>
+    </div>
+
+    
+  <footer>
+    <p>© 2025 Musitte - Café & Música</p>
+    <p>Seguinos en redes: @musittecafe</p>
+  </footer>
+
+</body>
+</html>
+

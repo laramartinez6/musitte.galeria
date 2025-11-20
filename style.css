@@ -1,0 +1,444 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    background-color: #f9f6f2;
+    color: #333333;
+    line-height: 1.6;
+}
+
+
+
+
+
+
+
+
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: #a8dadc;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.logo {
+    width: 50px;
+    height: auto;
+}
+
+.nombre {
+    font-family: 'Raleway', sans-serif;
+    font-weight: 700;
+    font-size: 1.8rem;
+    color: #8d1414;
+}
+
+/* NAV */
+.nav ul {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+.nav a {
+    text-decoration: none;
+    color: #333333;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.nav a:hover,
+.nav a.active {
+    color: #8d1414;
+}
+
+
+
+
+
+
+
+
+.hero {
+    background: url('img/hero-cafe.jpg') center/cover no-repeat;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #f9f6f2;
+    position: relative;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.4);
+}
+
+.hero-texto {
+    position: relative;
+    z-index: 1;
+    max-width: 600px;
+}
+
+.hero h2 {
+    font-family: 'Raleway', sans-serif;
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+.boton {
+    padding: 0.8rem 2rem;
+    background-color: #8d1414;
+    color: #f9f6f2;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.boton:hover {
+    background-color: #7b1212;
+    transform: scale(1.05);
+}
+
+
+
+
+
+
+
+.presentacion {
+    padding: 4rem 2rem;
+    text-align: center;
+    background-color: #f9f6f2;
+}
+
+.presentacion h2 {
+    font-family: 'Raleway', sans-serif;
+    font-size: 2rem;
+    color: #8d1414;
+    margin-bottom: 1rem;
+}
+
+.presentacion p {
+    max-width: 700px;
+    margin: 0 auto 2rem auto;
+}
+
+.img-presentacion {
+    width: 90%;
+    max-width: 700px;
+    border-radius: 15px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+
+
+
+
+
+.nosotros {
+    background-color: #f9f6f2;
+    padding: 4rem 2rem;
+    color: #333333;
+}
+
+.contenedor-nosotros {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 3rem;
+    flex-wrap: wrap;
+}
+
+.texto-nosotros {
+    flex: 1 1 400px;
+}
+
+.texto-nosotros h2 {
+    font-family: 'Raleway', sans-serif;
+    font-size: 2rem;
+    color: #8d1414;
+    margin-bottom: 1.5rem;
+}
+
+.texto-nosotros p {
+    font-size: 1.05rem;
+    margin-bottom: 1rem;
+    line-height: 1.7;
+}
+
+.imagen-nosotros {
+    flex: 1 1 350px;
+    display: flex;
+    justify-content: center;
+}
+
+.imagen-nosotros img {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 15px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+
+
+
+
+
+
+
+footer {
+    text-align: center;
+    padding: 2rem;
+    background-color: #a8dadc;
+    color: #333333;
+    font-size: 0.9rem;
+    border-top: 2px solid #8d1414;
+}
+
+
+
+
+
+
+
+
+.menu-container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.menu-columns {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.menu-section {
+    flex: 1;
+}
+
+h2 {
+    color: #8d1414;
+    border-bottom: 2px solid #8d1414;
+    padding-bottom: 5px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px dotted #ccc;
+}
+
+li:last-child {
+    border-bottom: none;
+}
+
+.price {
+    font-weight: bold;
+    color: #8B4513;
+}
+
+
+
+
+
+
+
+.contact-container {
+    max-width: 600px;
+    margin: 40px auto;
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.contact-container h2 {
+    color: #8B4513;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.contact-container p {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+input, textarea {
+    margin-top: 5px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+    background-color: #fdfbf9;
+}
+
+button {
+    margin-top: 20px;
+    padding: 12px;
+    background-color: #8d1414;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #7b1212;
+}
+
+
+
+
+
+
+
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .nav ul {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .hero h2 {
+        font-size: 2rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .menu-columns {
+        flex-direction: column;
+    }
+}
+
+
+
+
+
+
+
+
+.promo-header {
+    text-align: center;
+    padding: 3rem 1rem;
+    background-color: #a8dadc;
+    color: #333333;
+}
+
+.promo-header h1 {
+    font-family: 'Raleway', sans-serif;
+    font-size: 2.3rem;
+    color: #8d1414;
+    margin-bottom: 0.5rem;
+}
+
+.promo-header p {
+    font-size: 1.1rem;
+}
+
+.promos-container {
+    max-width: 1100px;
+    margin: 3rem auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    padding: 0 1.5rem;
+}
+
+.promo-card {
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.promo-card h2 {
+    font-family: 'Raleway', sans-serif;
+    font-size: 1.6rem;
+    margin-bottom: 1rem;
+    color: #8d1414;
+}
+
+.promo-card p {
+    margin-bottom: 1rem;
+}
+
+.promo-card label {
+    font-weight: bold;
+    margin-top: 10px;
+    display: block;
+}
+
+.promo-card input {
+    width: 100%;
+    margin-top: 5px;
+    margin-bottom: 1rem;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: #fdfbf9;
+}
+
+.promo-card button {
+    width: 100%;
+    padding: 12px;
+    background-color
+}

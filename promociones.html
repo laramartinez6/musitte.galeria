@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Musitte - Café & Música</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@500;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header class="header">
+    <div class="logo-container">
+      <img src="musitte.png" alt="Logo de Musitte" class="logo">
+      <h1 class="nombre">Musitte</h1>
+    </div>
+
+    <nav class="nav">
+      <ul>
+        <li><a href="index.html" class="active">Inicio</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="productos.html">Productos</a></li>
+        <li><a href="promociones.html" class="active">Promociones</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+   
+    <section class="promo-header">
+        <h1>Promociones Especiales</h1>
+        <p>Elegí tus productos y descubrí cuánto podés ahorrar.</p>
+    </section>
+
+    
+    <section class="promos-container">
+
+        <div class="promo-card">
+            <h2>2 Cafés y 50% en el Segundo</h2>
+            <p>Ingresá cuántos cafés querés llevar:</p>
+
+            <label>Cantidad de cafés:</label>
+            <input type="number" id="cafesCantidad" min="1" />
+
+            <label>Precio unitario ($):</label>
+            <input type="number" id="cafesPrecio" min="1" />
+
+            <button onclick="calcPromoCafes()">Calcular</button>
+
+            <div class="resultado" id="resultadoCafes"></div>
+        </div>
+
+
+        <div class="promo-card">
+            <h2>3 Medialunas al Precio de 2</h2>
+            <p>Ingresá cantidad y precio para calcular tu descuento:</p>
+
+            <label>Cantidad de medialunas:</label>
+            <input type="number" id="medialunasCantidad" min="1" />
+
+            <label>Precio unitario ($):</label>
+            <input type="number" id="medialunasPrecio" min="1" />
+
+            <button onclick="calcPromoMedialunas()">Calcular</button>
+
+            <div class="resultado" id="resultadoMedialunas"></div>
+        </div>
+
+ 
+        <div class="promo-card">
+            <h2>10% de Descuento en Compras Superiores a $30.000</h2>
+            <p>Ingresá el total de tu compra:</p>
+
+            <label>Total de compra ($):</label>
+            <input type="number" id="totalCompra" min="1" />
+
+            <button onclick="calcPromoTotal()">Calcular</button>
+
+            <div class="resultado" id="resultadoTotal"></div>
+        </div>
+    </section>
+
+
+
+  <footer>
+    <p>© 2025 Musitte - Café & Música</p>
+    <p>Seguinos en redes: @musittecafe</p>
+  </footer>
+
+  
+    <script src="promociones.js"></script>
+</body>
+</html>
